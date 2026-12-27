@@ -1,0 +1,319 @@
+{
+ "Capital Via / InfoTech": {
+  "drop": "financial advisory, not a tech employer"
+ },
+ "Kimirica": {
+  "drop": "consumer brand"
+ },
+ "RWS Moravia / Trantor": {
+  "drop": "Indore not confirmed"
+ },
+ "DataFlair": {
+  "drop": "training provider"
+ },
+ "Coderwing": {
+  "drop": "training provider"
+ },
+ "Technokri": {
+  "drop": "job board"
+ },
+ "Woodenstreet Tech": {
+  "drop": "Webdunia, a news portal"
+ },
+ "Cognitive Clouds": {
+  "drop": "TaskUs, a BPO"
+ },
+ "Mobinius / Codiant": {
+  "drop": "duplicate of Codiant"
+ },
+ "Kamtech": {
+  "drop": "management consulting"
+ },
+ "Bellatrix": {
+  "drop": "aerospace hardware"
+ },
+ "Simplilearn": {
+  "drop": "training provider"
+ },
+ "Sattva / Goodera": {
+  "drop": "no matching technical team evidence"
+ },
+ "FrontPage": {
+  "name": "FrontPage"
+ },
+ "ClinicalRadius / Walkover": {
+  "name": "Walkover",
+  "category": "SaaS / product"
+ },
+ "Iwebservices / WebMobril": {
+  "name": "WebMobril"
+ },
+ "Ibrinfotech": {
+  "name": "IBR Infotech"
+ },
+ "Codiant Software": {
+  "name": "Codiant"
+ },
+ "Vernacular / Reverie": {
+  "name": "Reverie Language Technologies"
+ },
+ "Ionixx / Sketch Brahma": {
+  "name": "Sketch Brahma"
+ },
+ "Exceleron / Goavega": {
+  "name": "Goavega"
+ },
+ "RapidAI / Subex": {
+  "name": "Subex",
+  "category": "SaaS / product"
+ },
+ "Ampere / Altigreen": {
+  "name": "Altigreen",
+  "category": "Electric vehicles"
+ },
+ "Mobisy / Bizom": {
+  "name": "Bizom (Mobisy)",
+  "category": "SaaS / product"
+ },
+ "Lambdatest": {
+  "name": "TestMu AI (formerly LambdaTest)"
+ },
+ "Krazybee / Vegrow": {
+  "name": "Vegrow",
+  "category": "AgriTech"
+ },
+ "Fibe / Fisdom": {
+  "name": "Fisdom"
+ },
+ "Beagle Security / Appknox": {
+  "name": "Appknox",
+  "category": "Cybersecurity"
+ },
+ "Unbxd / Netcore": {
+  "name": "Unbxd (Netcore)"
+ },
+ "Bangalore Softtech": {
+  "name": "Sasken Technologies",
+  "category": "IT services / software development"
+ },
+ "Open Financial": {
+  "name": "Open Financial Technologies",
+  "category": "Fintech"
+ },
+ "Kristal": {
+  "name": "Kristal.AI",
+  "description": "Digital wealth management platform",
+  "category": "Fintech"
+ },
+ "Zemoso Technologies": {
+  "name": "Zemoso Labs"
+ },
+ "Ultrahuman": {
+  "category": "HealthTech"
+ },
+ "Shop Kirana": {
+  "category": "E-commerce / retail tech"
+ },
+ "Genieplex Technologies": {
+  "description": "Homepage metadata is template text; no usable description published"
+ },
+ "QBurst": {
+  "careers": ""
+ },
+ "Locus": {
+  "careers": "",
+  "category": "Logistics tech"
+ },
+ "Whatfix": {
+  "category": "SaaS / product"
+ },
+ "HackerRank": {
+  "category": "SaaS / product"
+ },
+ "Exotel": {
+  "category": "SaaS / product"
+ },
+ "Zluri": {
+  "category": "SaaS / product"
+ },
+ "Webgility": {
+  "category": "SaaS / product"
+ },
+ "Covlant": {
+  "category": "SaaS / product"
+ },
+ "Walkover": {
+  "category": "SaaS / product"
+ },
+ "ConvertCart": {
+  "category": "SaaS / product"
+ },
+ "Procol": {
+  "category": "SaaS / product"
+ },
+ "Hevo Data": {
+  "category": "SaaS / product"
+ },
+ "BugRadar": {
+  "category": "SaaS / product"
+ },
+ "Robosoft Technologies": {
+  "category": "IT services / software development"
+ },
+ "Savo Technologies": {
+  "category": "IT services / software development"
+ },
+ "Beyond Key": {
+  "category": "IT services / software development"
+ },
+ "Pratham Software": {
+  "category": "IT services / software development"
+ },
+ "Creative Thoughts Informatics": {
+  "category": "IT services / software development"
+ },
+ "mxpertz": {
+  "category": "IT services / software development",
+  "description": "Software, web and mobile app development company in Indore"
+ },
+ "Syscraft Information System": {
+  "category": "IT services / software development"
+ },
+ "DigiPrima Technologies": {
+  "category": "IT services / software development"
+ },
+ "Techinfini Solutions": {
+  "category": "IT services / software development"
+ },
+ "Systango": {
+  "category": "IT services / software development"
+ },
+ "Bitcot": {
+  "category": "IT services / software development"
+ },
+ "Ideas2IT": {
+  "category": "IT services / software development"
+ },
+ "Impetus Technologies": {
+  "category": "IT services / software development"
+ },
+ "Lobotus Technology": {
+  "category": "IT services / software development"
+ },
+ "Quest Digiflex": {
+  "category": "IT services / software development"
+ },
+ "Vinfotech": {
+  "category": "IT services / software development"
+ },
+ "SNAB Solutions": {
+  "category": "IT services / software development"
+ },
+ "Zopsmart": {
+  "category": "IT services / software development"
+ },
+ "21K School": {
+  "category": "EdTech"
+ },
+ "Wayground": {
+  "category": "EdTech"
+ },
+ "GoSuper AI Tech": {
+  "category": "EdTech"
+ },
+ "CloudSEK": {
+  "category": "Cybersecurity"
+ },
+ "Kulfi": {
+  "category": "Consumer app"
+ },
+ "Eloelo": {
+  "category": "Consumer app"
+ },
+ "SquarFT": {
+  "category": "PropTech"
+ },
+ "Smallest.ai": {
+  "category": "AI / GenAI startup"
+ },
+ "Skit.ai": {
+  "category": "AI / GenAI startup"
+ },
+ "Bolna": {
+  "category": "AI / GenAI startup"
+ },
+ "Lyzr AI": {
+  "category": "AI / GenAI startup"
+ },
+ "Convin": {
+  "category": "AI / GenAI startup"
+ },
+ "Karya": {
+  "category": "AI / GenAI startup"
+ },
+ "Quantiphi": {
+  "category": "AI / GenAI startup"
+ },
+ "MathCo": {
+  "category": "AI / GenAI startup"
+ },
+ "Gushwork": {
+  "category": "AI / GenAI startup"
+ },
+ "UptimeAI": {
+  "category": "AI / GenAI startup"
+ },
+ "Linkites": {
+  "category": "AI / GenAI startup"
+ },
+ "Alphanext Technology Solutions": {
+  "category": "AI / GenAI startup"
+ },
+ "Acceldata": {
+  "category": "AI / GenAI startup"
+ },
+ "CynLr": {
+  "category": "Robotics"
+ },
+ "Ati Motors": {
+  "category": "Robotics"
+ },
+ "Recur Club": {
+  "category": "Fintech"
+ },
+ "Remidio": {
+  "category": "HealthTech"
+ },
+ "Tricog": {
+  "category": "HealthTech"
+ },
+ "Wysa": {
+  "category": "HealthTech"
+ },
+ "Meeden Labs": {
+  "category": "Staffing firm"
+ },
+ "BrandStory": {
+  "category": "Digital agency",
+  "careers": ""
+ },
+ "Cibirix": {
+  "category": "Digital agency"
+ },
+ "Switchr": {
+  "category": "Digital agency"
+ },
+ "Shipsy": {
+  "category": "Logistics tech"
+ },
+ "SpotDraft": {
+  "category": "LegalTech"
+ },
+ "Camncloud": {
+  "category": "AI video surveillance"
+ },
+ "Cyber Infrastructure (CIS)": {
+  "careers": "https://career.cisin.com/",
+  "category": "IT services / software development"
+ }
+}

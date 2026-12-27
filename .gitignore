@@ -1,0 +1,18 @@
+.venv/
+.env
+__pycache__/
+logs/
+
+# Personal: contains contact details
+input/*.pdf
+
+# Raw scraped pages and copied job postings: third-party content, not redistributed
+data/cache/
+data/fh/
+data/fh_detail/
+data/ats_*.json
+data/job_pages.json
+data/contact_pages.json
+
+# Generated
+output/view.html
